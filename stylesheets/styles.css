@@ -1588,14 +1588,15 @@
     align-items: center;
     justify-content: center;
     flex-shrink: 0;
+    width: 112px;
     padding-top: 4px;
   }
 
   .journey-logo {
-    width: 50px;
-    height: 50px;
+    width: 84px;
+    height: 84px;
     object-fit: contain;
-    border-radius: 10px;
+    border-radius: 14px;
     transition: filter 0.3s ease, opacity 0.3s ease;
     opacity: 0.85;
   }
@@ -2017,10 +2018,11 @@
     .journey-logos {
       flex-direction: row;
       gap: 16px;
+      width: auto;
     }
     .journey-logo {
-      width: 44px;
-      height: 44px;
+      width: 60px;
+      height: 60px;
     }
     .journey-logo.logo-wide {
       width: 92px;
